@@ -1,0 +1,31 @@
+{
+  "task": "recipe_v2",
+  "seeds": 5,
+  "sampling": "official MNIST train split",
+  "layer1_support_active_fraction": [
+    0.6382652997970581,
+    0.001327857601357111
+  ],
+  "basis_granular_overlap_MNIST": {
+    "task1_vs_task2": [
+      0.6354272959183673,
+      0.001195684519084996
+    ],
+    "task1_vs_task3": [
+      0.6354591836734695,
+      0.0010012958206701045
+    ],
+    "task1_vs_task4": [
+      0.6342155612244899,
+      0.0010925919450900474
+    ],
+    "task1_vs_task5": [
+      0.6322385204081632,
+      0.0009807752869406608
+    ]
+  },
+  "mean_pairwise_overlap": 0.6343351403061225,
+  "fraction_of_active_bases_shared": 0.9938424359084141,
+  "recipe_retention_note": "frozen base/scale/grid on split-MNIST -> near-zero held-out acc drop (probe_split_mnist_heldout CLOSED config)",
+  "toy_recipe_note": "5-peak toy in the recipe config -> 1.96e-16 forgetting (toy_5peak_repro)"
+}

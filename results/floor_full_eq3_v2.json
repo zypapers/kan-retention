@@ -1,0 +1,71 @@
+{
+  "task": "floor_full_eq3_v2",
+  "impl": "pykan",
+  "dtype": "float64",
+  "note": "full Theorem-2 Eq.(3) at Delta=0 in the theorem's ratio-free form (dwb, beta=rho*ws+ - ws-), all non-overlap channels open at once; includes the base-spline cross term. D_i is the functional drift; it equals forgetting only at zero residual.",
+  "worst_rel_err": 6.288532858051684e-15,
+  "cross_term_can_be_negative": true,
+  "cells": [
+    {
+      "lam": 0.01,
+      "steps": 100,
+      "overlap": 0,
+      "D_meas": 0.007612281207863739,
+      "D_pred": 0.007612281207863782,
+      "rel_err": 5.697120970073893e-15,
+      "term_base": 0.00026700663308485133,
+      "term_scale": 0.01067024906065793,
+      "term_cross": -0.0033249744858790003,
+      "beta": 0.22627190060567304,
+      "dwb": 0.0682243478622121,
+      "rho": 0.9512175302423342
+    },
+    {
+      "lam": 0.01,
+      "steps": 400,
+      "overlap": 0,
+      "D_meas": 0.00027585503886740775,
+      "D_pred": 0.000275855038867406,
+      "rel_err": 6.288532858051684e-15,
+      "term_base": 0.0012372161726132392,
+      "term_scale": 0.000368213726114386,
+      "term_cross": -0.001329574859860219,
+      "beta": 0.04203328509173687,
+      "dwb": 0.1468592013297414,
+      "rho": 0.8186898039137933
+    },
+    {
+      "lam": 0.1,
+      "steps": 100,
+      "overlap": 0,
+      "D_meas": 0.0436081373939595,
+      "D_pred": 0.043608137393959495,
+      "rel_err": 1.591192451358491e-16,
+      "term_base": 0.00415763359517962,
+      "term_scale": 0.021030552982342472,
+      "term_cross": 0.018419950816437405,
+      "beta": -0.317664506452771,
+      "dwb": 0.2692163763742905,
+      "rho": 0.6057704364907279
+    },
+    {
+      "lam": 0.1,
+      "steps": 400,
+      "overlap": 0,
+      "D_meas": 0.38228141291536105,
+      "D_pred": 0.382281412915361,
+      "rel_err": 1.4521017594844004e-16,
+      "term_base": 0.0184128500947357,
+      "term_scale": 0.23444321133823603,
+      "term_cross": 0.1294253514823893,
+      "beta": -1.060625775619363,
+      "dwb": 0.5665508253595692,
+      "rho": 0.1346580429260134
+    }
+  ],
+  "env": {
+    "pykan": "0.2.8",
+    "torch": "2.11.0",
+    "numpy": "2.4.6"
+  }
+}

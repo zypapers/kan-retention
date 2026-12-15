@@ -1,0 +1,14 @@
+{
+  "probe": "class_incremental_mlp_control_heldout",
+  "backbone": "MLP [784,32] SiLU",
+  "head": "shared 10-way",
+  "seeds": 5,
+  "eval": "official MNIST test split, full per-class subset, fixed across seeds",
+  "forgetting_mean": 0.999432647228241,
+  "forgetting_std": 0.00018913745880126952,
+  "note": "same protocol as probe_class_incremental_mnist_heldout with an MLP backbone. A comparable collapse shows the large class-incremental drop is not unique to KANs under this protocol.",
+  "env": {
+    "torch": "2.11.0",
+    "numpy": "2.4.6"
+  }
+}

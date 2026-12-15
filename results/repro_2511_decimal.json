@@ -1,0 +1,162 @@
+{
+  "task": "repro_2511_decimal",
+  "provenance": {
+    "repo": "github.com/marufur-cs/AAAI26",
+    "commit": "78d8394a800a9f33e49e61834b10cd951027331e",
+    "script": "Synthetic_addition/Theorem_1.py"
+  },
+  "config": {
+    "model": "KAN[2,3,2] (efficient-kan)",
+    "opt": "AdamW lr=1e-3 wd=1e-4",
+    "epochs": 100,
+    "ex": 5,
+    "support_threshold_t": 0.0,
+    "optimizer_reset": false
+  },
+  "results": {
+    "grid10_pair1-2": {
+      "grid": 10,
+      "pair": [
+        1,
+        2
+      ],
+      "F_mean": 0.035166953083678634,
+      "F_std": 0.003273872341738039,
+      "Delta_mean": 0.6153846383094788,
+      "F_over_Delta_mean": 0.05714629663211233,
+      "F_over_Delta_std": 0.005320042357137292
+    },
+    "grid10_pair2-3": {
+      "grid": 10,
+      "pair": [
+        2,
+        3
+      ],
+      "F_mean": 0.03708242324065836,
+      "F_std": 0.005936539259445417,
+      "Delta_mean": 0.6256410479545593,
+      "F_over_Delta_mean": 0.059535488440886,
+      "F_over_Delta_std": 0.010691359865025573
+    },
+    "grid10_pair3-4": {
+      "grid": 10,
+      "pair": [
+        3,
+        4
+      ],
+      "F_mean": 0.04509327189396117,
+      "F_std": 0.003997252300044,
+      "Delta_mean": 0.6307692527770996,
+      "F_over_Delta_mean": 0.07159011859296308,
+      "F_over_Delta_std": 0.0071432536309570345
+    },
+    "grid10_pair4-5": {
+      "grid": 10,
+      "pair": [
+        4,
+        5
+      ],
+      "F_mean": 0.029507736853191774,
+      "F_std": 0.01766700976353214,
+      "Delta_mean": 0.6153846383094788,
+      "F_over_Delta_mean": 0.04795007060015731,
+      "F_over_Delta_std": 0.028708889796250244
+    },
+    "grid15_pair1-2": {
+      "grid": 15,
+      "pair": [
+        1,
+        2
+      ],
+      "F_mean": 0.03299340409902076,
+      "F_std": 0.002310787538720528,
+      "Delta_mean": 0.6111111044883728,
+      "F_over_Delta_mean": 0.05398920729258079,
+      "F_over_Delta_std": 0.003781288740703113
+    },
+    "grid15_pair2-3": {
+      "grid": 15,
+      "pair": [
+        2,
+        3
+      ],
+      "F_mean": 0.0281020005994631,
+      "F_std": 0.0074526314297896894,
+      "Delta_mean": 0.6111111044883728,
+      "F_over_Delta_mean": 0.04598509238838054,
+      "F_over_Delta_std": 0.01219521519909067
+    },
+    "grid15_pair3-4": {
+      "grid": 15,
+      "pair": [
+        3,
+        4
+      ],
+      "F_mean": 0.03541148717675151,
+      "F_std": 0.009000703337922621,
+      "Delta_mean": 0.6111111044883728,
+      "F_over_Delta_mean": 0.05794607055356701,
+      "F_over_Delta_std": 0.014728423803488374
+    },
+    "grid15_pair4-5": {
+      "grid": 15,
+      "pair": [
+        4,
+        5
+      ],
+      "F_mean": 0.02997109248337903,
+      "F_std": 0.015912871606415517,
+      "Delta_mean": 0.6111111044883728,
+      "F_over_Delta_mean": 0.049043606413388716,
+      "F_over_Delta_std": 0.02603924472905447
+    },
+    "grid20_pair1-2": {
+      "grid": 20,
+      "pair": [
+        1,
+        2
+      ],
+      "F_mean": 0.026987956809038566,
+      "F_std": 0.004721542967679319,
+      "Delta_mean": 0.52173912525177,
+      "F_over_Delta_mean": 0.05172691773118467,
+      "F_over_Delta_std": 0.009049624111285301
+    },
+    "grid20_pair2-3": {
+      "grid": 20,
+      "pair": [
+        2,
+        3
+      ],
+      "F_mean": 0.025207276922449125,
+      "F_std": 0.006614491355383577,
+      "Delta_mean": 0.52173912525177,
+      "F_over_Delta_mean": 0.048313947914650095,
+      "F_over_Delta_std": 0.012677775223760908
+    },
+    "grid20_pair3-4": {
+      "grid": 20,
+      "pair": [
+        3,
+        4
+      ],
+      "F_mean": 0.03279240256591862,
+      "F_std": 0.0024674603516432565,
+      "Delta_mean": 0.52173912525177,
+      "F_over_Delta_mean": 0.06285210554239026,
+      "F_over_Delta_std": 0.004729299054297607
+    },
+    "grid20_pair4-5": {
+      "grid": 20,
+      "pair": [
+        4,
+        5
+      ],
+      "F_mean": 0.016624039187789208,
+      "F_std": 0.008415658288701987,
+      "Delta_mean": 0.52173912525177,
+      "F_over_Delta_mean": 0.03186274209312388,
+      "F_over_Delta_std": 0.016130011880249415
+    }
+  }
+}

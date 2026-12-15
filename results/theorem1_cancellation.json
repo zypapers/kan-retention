@@ -1,0 +1,50 @@
+{
+  "check": "theorem1_cancellation",
+  "delta": 0.1,
+  "result": {
+    "degenerate": {
+      "mode": "degenerate",
+      "lam_min": 0.0,
+      "lam_max": 0.11480934982363887,
+      "ker_dim": 1,
+      "D_antisymmetric": 0.0,
+      "maxabs_antisymmetric": 0.0,
+      "D_symmetric": 0.002296186996472778,
+      "maxabs_symmetric": 0.05202908952749929,
+      "both_scalars_moved": true
+    },
+    "generic": {
+      "mode": "generic",
+      "lam_min": 0.0011294764221748063,
+      "lam_max": 0.32299713511441247,
+      "ker_dim": 0,
+      "D_antisymmetric": 0.005687093377882714,
+      "maxabs_antisymmetric": 0.08918820014131576,
+      "D_symmetric": 0.000795438852849038,
+      "maxabs_symmetric": 0.04235586415847992,
+      "both_scalars_moved": true
+    },
+    "verdict": {
+      "degenerate_singular": true,
+      "degenerate_cancels": true,
+      "generic_pd": true,
+      "generic_drifts": true,
+      "all_pass": true,
+      "finite_change_exact": true,
+      "multioutput_block_exact": true
+    },
+    "finite_change": {
+      "err_decomp": 1.7763568394002505e-15,
+      "jacobian_miss": 0.21675298078783156,
+      "err_quad": 1.6653345369377348e-16,
+      "D": 0.36472697632247053
+    },
+    "multioutput_block": {
+      "err_block": 6.938893903907228e-18,
+      "naive_gap": 0.0051495734975560425,
+      "D_true": 0.033684442612881005,
+      "D_anti_true": 0.00113088107435494,
+      "D_anti_naive": 0.0
+    }
+  }
+}

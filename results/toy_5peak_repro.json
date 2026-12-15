@@ -1,0 +1,41 @@
+{
+  "task": "toy_5peak_reproduction",
+  "config": {
+    "width": [
+      1,
+      1
+    ],
+    "grid": 200,
+    "k": 3,
+    "noise_scale": 0.1,
+    "sp_trainable": false,
+    "sb_trainable": false,
+    "base_fun": "zero",
+    "opt": "LBFGS",
+    "steps": 100,
+    "update_grid": false,
+    "source": "pykan docs/Example/Example_8_continual_learning"
+  },
+  "pykan_version": "0.2.8",
+  "mse_when_first_learned": {
+    "peak_0": 1.5948623084511376e-11,
+    "peak_1": 1.594862671308717e-11,
+    "peak_2": 1.5948626712974864e-11,
+    "peak_3": 1.5948626713042974e-11,
+    "peak_4": 1.5948623086042397e-11
+  },
+  "mse_after_all_phases": {
+    "peak_0": 1.5948816695089028e-11,
+    "peak_1": 1.5948820744362987e-11,
+    "peak_2": 1.5948820662200474e-11,
+    "peak_3": 1.5948823052757408e-11,
+    "peak_4": 1.5948623086042397e-11
+  },
+  "forgetting_per_earlier_peak": {
+    "peak_0": 1.9361057765152983e-16,
+    "peak_1": 1.9403127581741243e-16,
+    "peak_2": 1.939492256107977e-16,
+    "peak_3": 1.9633971443423725e-16
+  },
+  "max_forgetting": 1.9633971443423725e-16
+}

@@ -1,0 +1,188 @@
+{
+  "check": "prop1_one_step",
+  "grid": 10,
+  "lr": 0.1,
+  "n_task1_points": 7,
+  "worst_identity_err": 1.93421667571414e-16,
+  "all_pass": true,
+  "rows": [
+    {
+      "k": 1,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 1,
+      "D1": 0.0018559999999999985,
+      "max_abs_identity_err": 5.551115123125783e-17,
+      "min_prod_over_shared_edges": 0.1600000000000003,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 1,
+      "m": 1,
+      "d": 1,
+      "n_out": 1,
+      "shared": 0,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.0,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 2,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 2,
+      "D1": 0.0010862052999999982,
+      "max_abs_identity_err": 6.245004513516506e-17,
+      "min_prod_over_shared_edges": 0.22439999999999996,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 2,
+      "m": 1,
+      "d": 1,
+      "n_out": 1,
+      "shared": 1,
+      "D1": 3.207679999999992e-05,
+      "max_abs_identity_err": 5.0306980803327406e-17,
+      "min_prod_over_shared_edges": 0.006400000000000027,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 2,
+      "m": 2,
+      "d": 1,
+      "n_out": 1,
+      "shared": 0,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.0,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 3,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 3,
+      "D1": 0.001239865026432097,
+      "max_abs_identity_err": 8.326672684688674e-17,
+      "min_prod_over_shared_edges": 0.2324622222222224,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 3,
+      "m": 2,
+      "d": 1,
+      "n_out": 1,
+      "shared": 1,
+      "D1": 1.2915417622572475e-07,
+      "max_abs_identity_err": 1.0213184464813452e-16,
+      "min_prod_over_shared_edges": 0.00011377777777777809,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 3,
+      "m": 3,
+      "d": 1,
+      "n_out": 1,
+      "shared": 0,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.0,
+      "case": "single edge",
+      "pass": true
+    },
+    {
+      "k": 1,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 1,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.1600000000000003,
+      "case": "control: scale zero",
+      "pass": true
+    },
+    {
+      "k": 1,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 1,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.1600000000000003,
+      "case": "control: zero loss derivative",
+      "pass": true
+    },
+    {
+      "k": 3,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 3,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.2324622222222224,
+      "case": "control: scale zero",
+      "pass": true
+    },
+    {
+      "k": 3,
+      "m": 0,
+      "d": 1,
+      "n_out": 1,
+      "shared": 3,
+      "D1": 0.0,
+      "max_abs_identity_err": 0.0,
+      "min_prod_over_shared_edges": 0.2324622222222224,
+      "case": "control: zero loss derivative",
+      "pass": true
+    },
+    {
+      "k": 2,
+      "m": 1,
+      "d": 2,
+      "n_out": 2,
+      "shared": 2,
+      "D1": 0.0011111403519999993,
+      "max_abs_identity_err": 6.938893903907228e-17,
+      "min_prod_over_shared_edges": 0.006400000000000027,
+      "case": "2 inputs x 2 outputs, negative scales",
+      "pass": true
+    },
+    {
+      "k": 3,
+      "m": 2,
+      "d": 2,
+      "n_out": 2,
+      "shared": 2,
+      "D1": 4.47390066445981e-06,
+      "max_abs_identity_err": 1.93421667571414e-16,
+      "min_prod_over_shared_edges": 0.00011377777777777809,
+      "case": "2 inputs x 2 outputs, negative scales",
+      "pass": true
+    }
+  ],
+  "provenance": {
+    "impl": "pykan",
+    "dtype": "float64",
+    "loss": "sum_q (f_q(x') - y'_q)^2",
+    "frozen": [
+      "base",
+      "spline_scale",
+      "grid"
+    ]
+  }
+}

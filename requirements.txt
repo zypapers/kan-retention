@@ -1,0 +1,20 @@
+# Project dependencies (CPU-only; Python 3.12).
+#
+# PyTorch: install the CPU wheel first so the plain "torch" pin below does not
+# pull the default CUDA build:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+#
+# The complete pip freeze of the results-producing machine is kept separately
+# as environment-full.txt (provenance record, not an installation path).
+pykan==0.2.8
+torch==2.11.0
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+sympy==1.14.0
+tqdm==4.67.3
+pandas==3.0.2
+PyYAML==6.0.1

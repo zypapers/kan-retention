@@ -1,0 +1,17 @@
+{
+ "note": "Uniform environment for ALL results/*.json in this project. Individual result JSONs written before 2026-07-03 do not each carry a version stamp; they were all produced in this single environment (pykan 0.2.8 is recorded directly in toy_5peak_repro.json and margin/aggregate JSONs). New JSONs stamp env in-file.",
+ "python": "3.12.3",
+ "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+ "hardware": "12-core AMD Ryzen 9 9900X CPU, 64 GB RAM; no GPU used",
+ "packages": {
+  "pykan": "0.2.8",
+  "torch": "2.11.0",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.10.9",
+  "scikit-learn": "1.8.0"
+ },
+ "project_git_commit_at_stamp": "62a3ee82d9cfe6b9d6acf7f2360ff40a49abe384",
+ "pykan_note": "pykan 0.2.8 installed from PyPI (no upstream git commit; PyPI build is the provenance).",
+ "prior_work_repro_commit": "78d8394a800a9f33e49e61834b10cd951027331e (github.com/marufur-cs/AAAI26, their efficient-kan)"
+}

@@ -1,0 +1,27 @@
+{
+  "probe": "hidden_mlp_reframe",
+  "opt": "lbfgs",
+  "seeds": 10,
+  "results": {
+    "KAN retention (base off, scale froz, grid froz)": {
+      "F0_median": 2.7977125324193567e-10,
+      "F0_std": 7.783049065906663e-10
+    },
+    "KAN pykan-DEFAULTS (base on, scale on, grid froz)": {
+      "F0_median": 0.11770480878588402,
+      "F0_std": 0.022134501029916258
+    },
+    "KAN defaults + grid updates": {
+      "F0_median": 0.23862233477466266,
+      "F0_std": 0.0022703497945592913
+    },
+    "MLP (1, 32, 1) (SiLU)": {
+      "F0_median": 57659.667476580966,
+      "F0_std": 1018405.5670477981
+    },
+    "MLP (1, 64, 64, 1) (SiLU)": {
+      "F0_median": 31903.504770972904,
+      "F0_std": 1694777.11503006
+    }
+  }
+}

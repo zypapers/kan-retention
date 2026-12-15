@@ -1,0 +1,493 @@
+{
+  "check": "prop4_residual_diag",
+  "n_seeds": 8,
+  "threshold": 0.01,
+  "reproduces_stored_rel_1e-9": true,
+  "max_rel_diff_vs_stored": 6.186431108687175e-10,
+  "max_leak_min_basis": 0.009743999724899411,
+  "exact_mask_all_zero": true,
+  "max_rebuild_abs_err": 2.0946785972419946e-16,
+  "no_other_task1_coef_moved": true,
+  "rows": [
+    {
+      "threshold_mask": {
+        "seed": 0,
+        "mask": "threshold",
+        "D1": 5.337076861412954e-10,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 4,
+            "task1_max_basis": 3.455691068174777e-07,
+            "task2_max_basis": 0.6664812564181103,
+            "abs_coef_update": 1.9336517400051028,
+            "D1_this_coef": 1.1160059598037799e-14
+          },
+          {
+            "input": 1,
+            "basis": 4,
+            "task1_max_basis": 0.006178593226396689,
+            "task2_max_basis": 1.2383671522796422e-07,
+            "abs_coef_update": 9.93954409542197e-08,
+            "D1_this_coef": 4.916260094271246e-20
+          },
+          {
+            "input": 1,
+            "basis": 8,
+            "task1_max_basis": 0.029095404892733857,
+            "task2_max_basis": 0.0015683903918492117,
+            "abs_coef_update": 0.002281662072377527,
+            "D1_this_coef": 5.357296313788424e-10
+          }
+        ],
+        "n_shared_threshold": 5,
+        "n_shared_exact": 8,
+        "n_leak": 3,
+        "D1_rebuilt_from_leak": 5.337076861410221e-10,
+        "rebuild_max_abs_err": 1.5906615917978694e-16,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 0,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 4,
+            "task1_max_basis": 3.45569106817489e-07,
+            "task2_max_basis": 0.6664812564181104,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 1,
+            "basis": 4,
+            "task1_max_basis": 0.006178593226396669,
+            "task2_max_basis": 1.2383671522796348e-07,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 1,
+            "basis": 8,
+            "task1_max_basis": 0.02909540489273379,
+            "task2_max_basis": 0.0015683903918492117,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 5,
+        "n_shared_exact": 8,
+        "n_leak": 3,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 4.4636422259114534e-13
+    },
+    {
+      "threshold_mask": {
+        "seed": 1,
+        "mask": "threshold",
+        "D1": 9.823788621676276e-10,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 8,
+            "task1_max_basis": 9.988411527108807e-09,
+            "task2_max_basis": 0.6666620424687457,
+            "abs_coef_update": 1.0015804154761043,
+            "D1_this_coef": 2.3686998585084955e-18
+          },
+          {
+            "input": 1,
+            "basis": 8,
+            "task1_max_basis": 0.0002924099607920985,
+            "task2_max_basis": 0.6666572726912263,
+            "abs_coef_update": 0.5965768091461048,
+            "D1_this_coef": 9.822906577201514e-10
+          }
+        ],
+        "n_shared_threshold": 4,
+        "n_shared_exact": 6,
+        "n_leak": 2,
+        "D1_rebuilt_from_leak": 9.823788621676237e-10,
+        "rebuild_max_abs_err": 3.253707660287944e-17,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 1,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 8,
+            "task1_max_basis": 9.988411527108807e-09,
+            "task2_max_basis": 0.6666620424687457,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 1,
+            "basis": 8,
+            "task1_max_basis": 0.0002924099607920985,
+            "task2_max_basis": 0.6666572726912263,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 4,
+        "n_shared_exact": 6,
+        "n_leak": 2,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 4.572157340855393e-13
+    },
+    {
+      "threshold_mask": {
+        "seed": 2,
+        "mask": "threshold",
+        "D1": 1.5735477838019303e-05,
+        "leak_coefs": [
+          {
+            "input": 1,
+            "basis": 8,
+            "task1_max_basis": 0.00956744816794319,
+            "task2_max_basis": 0.27843423178648524,
+            "abs_coef_update": 1.703306287039663,
+            "D1_this_coef": 1.5735477838019374e-05
+          }
+        ],
+        "n_shared_threshold": 6,
+        "n_shared_exact": 7,
+        "n_leak": 1,
+        "D1_rebuilt_from_leak": 1.5735477838019374e-05,
+        "rebuild_max_abs_err": 9.020562075079397e-17,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 2,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 1,
+            "basis": 8,
+            "task1_max_basis": 0.009567448167943183,
+            "task2_max_basis": 0.27843423178648524,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 6,
+        "n_shared_exact": 7,
+        "n_leak": 1,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 9.258674469721534e-15
+    },
+    {
+      "threshold_mask": {
+        "seed": 3,
+        "mask": "threshold",
+        "D1": 5.0073878672345915e-06,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 4,
+            "task1_max_basis": 0.00026990363909646563,
+            "task2_max_basis": 0.6666583391251789,
+            "abs_coef_update": 1.4441021644173988,
+            "D1_this_coef": 4.348682707931599e-09
+          },
+          {
+            "input": 0,
+            "basis": 6,
+            "task1_max_basis": 0.6660251080533508,
+            "task2_max_basis": 0.00858247242038106,
+            "abs_coef_update": 0.005786349948300712,
+            "D1_this_coef": 4.42336893067518e-06
+          },
+          {
+            "input": 1,
+            "basis": 7,
+            "task1_max_basis": 0.651456538022144,
+            "task2_max_basis": 0.0004591470200797799,
+            "abs_coef_update": 0.0002840330701441851,
+            "D1_this_coef": 1.9874107728355446e-08
+          }
+        ],
+        "n_shared_threshold": 3,
+        "n_shared_exact": 6,
+        "n_leak": 3,
+        "D1_rebuilt_from_leak": 5.007387867234589e-06,
+        "rebuild_max_abs_err": 1.6612687787909142e-16,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 3,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 4,
+            "task1_max_basis": 0.00026990363909646465,
+            "task2_max_basis": 0.6666583391251789,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 0,
+            "basis": 6,
+            "task1_max_basis": 0.6660251080533508,
+            "task2_max_basis": 0.00858247242038106,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 1,
+            "basis": 7,
+            "task1_max_basis": 0.6514565380221438,
+            "task2_max_basis": 0.00045914702007978134,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 3,
+        "n_shared_exact": 6,
+        "n_leak": 3,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 0.0
+    },
+    {
+      "threshold_mask": {
+        "seed": 4,
+        "mask": "threshold",
+        "D1": 0.0004702048568417519,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 7,
+            "task1_max_basis": 0.6666643216198045,
+            "task2_max_basis": 0.009743999724899411,
+            "abs_coef_update": 0.0461788172386981,
+            "D1_this_coef": 0.0004700613590365733
+          },
+          {
+            "input": 1,
+            "basis": 4,
+            "task1_max_basis": 6.506326901234052e-05,
+            "task2_max_basis": 0.6665705835138742,
+            "abs_coef_update": 1.489833777956122,
+            "D1_this_coef": 2.7459926807645215e-10
+          }
+        ],
+        "n_shared_threshold": 4,
+        "n_shared_exact": 6,
+        "n_leak": 2,
+        "D1_rebuilt_from_leak": 0.00047020485684175163,
+        "rebuild_max_abs_err": 1.249000902703301e-16,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 4,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 7,
+            "task1_max_basis": 0.6666643216198046,
+            "task2_max_basis": 0.00974399972489942,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 1,
+            "basis": 4,
+            "task1_max_basis": 6.506326901234015e-05,
+            "task2_max_basis": 0.666570583513874,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 4,
+        "n_shared_exact": 6,
+        "n_leak": 2,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 0.0
+    },
+    {
+      "threshold_mask": {
+        "seed": 5,
+        "mask": "threshold",
+        "D1": 2.943713710581801e-06,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 6,
+            "task1_max_basis": 0.43611408609275704,
+            "task2_max_basis": 0.0057571351551041535,
+            "abs_coef_update": 0.005350315586217236,
+            "D1_this_coef": 2.9437137105818403e-06
+          }
+        ],
+        "n_shared_threshold": 5,
+        "n_shared_exact": 6,
+        "n_leak": 1,
+        "D1_rebuilt_from_leak": 2.9437137105818403e-06,
+        "rebuild_max_abs_err": 2.0946785972419946e-16,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 5,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 6,
+            "task1_max_basis": 0.43611408609275704,
+            "task2_max_basis": 0.0057571351551041535,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 5,
+        "n_shared_exact": 6,
+        "n_leak": 1,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 1.496263481699754e-14
+    },
+    {
+      "threshold_mask": {
+        "seed": 6,
+        "mask": "threshold",
+        "D1": 2.0128406560963281e-16,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 8,
+            "task1_max_basis": 7.990456263367169e-07,
+            "task2_max_basis": 0.6666472060561749,
+            "abs_coef_update": 0.08617601815151169,
+            "D1_this_coef": 1.04708242520263e-16
+          },
+          {
+            "input": 1,
+            "basis": 4,
+            "task1_max_basis": 2.338374456426297e-08,
+            "task2_max_basis": 0.6665628449526462,
+            "abs_coef_update": 1.070373297585775,
+            "D1_this_coef": 1.5640102983853266e-17
+          }
+        ],
+        "n_shared_threshold": 4,
+        "n_shared_exact": 6,
+        "n_leak": 2,
+        "D1_rebuilt_from_leak": 2.0128406557337386e-16,
+        "rebuild_max_abs_err": 1.573660769789439e-17,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 6,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [
+          {
+            "input": 0,
+            "basis": 8,
+            "task1_max_basis": 7.990456263367169e-07,
+            "task2_max_basis": 0.6666472060561749,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          },
+          {
+            "input": 1,
+            "basis": 4,
+            "task1_max_basis": 2.338374456426297e-08,
+            "task2_max_basis": 0.6665628449526462,
+            "abs_coef_update": 0.0,
+            "D1_this_coef": 0.0
+          }
+        ],
+        "n_shared_threshold": 4,
+        "n_shared_exact": 6,
+        "n_leak": 2,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 6.186431108687175e-10
+    },
+    {
+      "threshold_mask": {
+        "seed": 7,
+        "mask": "threshold",
+        "D1": 0.0,
+        "leak_coefs": [],
+        "n_shared_threshold": 7,
+        "n_shared_exact": 7,
+        "n_leak": 0,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "exact_mask": {
+        "seed": 7,
+        "mask": "exact",
+        "D1": 0.0,
+        "leak_coefs": [],
+        "n_shared_threshold": 7,
+        "n_shared_exact": 7,
+        "n_leak": 0,
+        "D1_rebuilt_from_leak": 0.0,
+        "rebuild_max_abs_err": 0.0,
+        "task1_excited_coef_moved_outside_leak": false
+      },
+      "rel_diff_vs_stored": 0.0
+    }
+  ],
+  "provenance": {
+    "impl": "pykan",
+    "env": {
+      "pykan": "0.2.8",
+      "torch": "2.11.0+cu130",
+      "numpy": "2.4.6"
+    },
+    "config": {
+      "width": [
+        1,
+        2,
+        1
+      ],
+      "grid": 10,
+      "k": 3,
+      "opt": "SGD lr=3e-2 steps=600",
+      "dtype": "float64",
+      "frozen": [
+        "layer 1",
+        "layer-2 base",
+        "layer-2 spline_scale",
+        "grid",
+        "layer-2 shared coefficients (threshold or exact mask)"
+      ]
+    }
+  }
+}

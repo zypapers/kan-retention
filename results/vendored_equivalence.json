@@ -1,0 +1,9 @@
+{
+  "check": "vendored_equivalence",
+  "old": "KANLinear extracted from github.com/marufur-cs/AAAI26 commit 78d8394 (Synthetic_addition/decimal_addition.py)",
+  "new": "github.com/Blealtan/efficient-kan commit 7b6ce1c87f18c8bc90c208f6b494042344216b11 src/efficient_kan/kan.py (MIT)",
+  "forward_max_abs_diff": 0.0,
+  "support_mask_mismatches": 0,
+  "input": "64x7 randn, identical state_dict",
+  "verdict": "identical"
+}

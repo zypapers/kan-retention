@@ -1,0 +1,22 @@
+{
+  "probe": "class_incremental_mnist_heldout",
+  "seeds": 5,
+  "eval": "official MNIST test split, full per-class subset, fixed across seeds/configs",
+  "drops": {
+    "closed": [
+      0.9912056684494018,
+      0.0017842092831473896
+    ],
+    "open_static": [
+      0.9985815763473511,
+      0.00029903373204689373
+    ],
+    "open": [
+      0.9987707018852234,
+      0.0002316159324616929
+    ]
+  },
+  "backbone_nonoverlap_share_static": 0.007386384921028842,
+  "backbone_nonoverlap_share_grid": 0.0075743445633139495,
+  "note": "near-complete class-incremental accuracy forgetting occurs under the shared-head protocol even with the studied non-overlap channels closed; the saturated accuracy metric cannot attribute the channels' incremental contribution here."
+}

@@ -1,0 +1,66 @@
+{
+  "task": "repro_2511_aggregate",
+  "provenance": {
+    "their_repo": "github.com/marufur-cs/AAAI26",
+    "their_commit": "78d8394a800a9f33e49e61834b10cd951027331e",
+    "their_script": "Synthetic_addition/decimal_addition.py",
+    "reads": "results/repro_2511_decimal.json",
+    "env": {
+      "pykan": "0.2.8",
+      "torch": "2.11.0",
+      "numpy": "2.4.6"
+    }
+  },
+  "config": {
+    "model": "KAN[2,3,2] (efficient-kan)",
+    "opt": "AdamW wd=1e-4",
+    "ex": 5,
+    "seed": 0,
+    "cell": "grid10 pair(1,2) for robustness"
+  },
+  "pairwise_aggregate": {
+    "n_cells": 12,
+    "F_min": 0.016624039187789208,
+    "F_max": 0.04509327189396117,
+    "Delta_min": 0.52173912525177,
+    "Delta_max": 0.6307692527770996,
+    "F_over_Delta_mean": 0.05316180534961539,
+    "F_over_Delta_cv": 0.17914600881188755
+  },
+  "epoch_robustness_grid10_pair12": {
+    "100": {
+      "F_mean": 0.03516695094334201,
+      "F_std": 0.0032738752834237726
+    },
+    "300": {
+      "F_mean": 0.03900176493061582,
+      "F_std": 0.007035916019171047
+    },
+    "1000": {
+      "F_mean": 0.045078142671018215,
+      "F_std": 0.00686932983445091
+    }
+  },
+  "lr_robustness_grid10_pair12": {
+    "0.001": {
+      "F_mean": 0.03662997352585777,
+      "F_std": 0.006959380164084308
+    },
+    "0.003": {
+      "F_mean": 0.040631681102448455,
+      "F_std": 0.006567000109466738
+    },
+    "0.01": {
+      "F_mean": 0.033163460245882556,
+      "F_std": 0.007063380903000779
+    },
+    "0.03": {
+      "F_mean": 0.011236321617125214,
+      "F_std": 0.059319475068783996
+    }
+  },
+  "cumulative_grid10_task1_after_all5": {
+    "F_mean": 0.12297699158097941,
+    "F_std": 0.04624623861283124
+  }
+}

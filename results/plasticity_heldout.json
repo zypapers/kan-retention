@@ -1,0 +1,19 @@
+{
+  "task": "plasticity_heldout",
+  "seeds": 5,
+  "eval": "official MNIST test split, full per-class subset, fixed across seeds/configs",
+  "results": {
+    "recipe": {
+      "plasticity_mean": 0.9647841215133667,
+      "plasticity_std": 0.001472391044815993,
+      "forgetting_mean": 0.00018913745880126952,
+      "forgetting_std": 0.00023164513265489282
+    },
+    "default": {
+      "plasticity_mean": 0.9868212747573853,
+      "plasticity_std": 0.0008036980325010832,
+      "forgetting_mean": 0.020141863822937013,
+      "forgetting_std": 0.011737202316028662
+    }
+  }
+}
